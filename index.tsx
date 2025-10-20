@@ -8,9 +8,9 @@
  import { createClient, SupabaseClient } from '@supabase/supabase-js';
  
  // --- Supabase Client Setup ---
- const supabaseUrl = 'https://tcthikbpjqnkvywtsyma.supabase.co';
+ const supabaseUrl = 'https://eqabifvvdxzphrurbkzc.supabase.co';
  const supabaseKey =
-   'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRjdGhpa2JwanFua3Z5d3RzeW1hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTc3MTUzNjQsImV4cCI6MjA3MzI5MTM2NH0.0KZLCp0HfR1XNywIBE3DLZOBCHp4UHR8Kq3ciYD4R5A';
+   'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVxYWJpZnZ2ZHh6cGhydXJia3pjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjA5NDcxODcsImV4cCI6MjA3NjUyMzE4N30.U6Lv2BjS5VvcbIadxcuhvJVKhcDpyq5Ztfp0KdV2_MI';
  
  const isSupabaseConfigured = supabaseUrl && supabaseKey;
  
